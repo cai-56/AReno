@@ -1,0 +1,1 @@
+{"path": "fixed", "route": "packed_next_token_logprobs", "seed": 588, "algo": "sft", "context": 1024, "data_sha256": "d445c395cd3afc41b13dd06c1b2c4573ac0ea670559e00aaa4dbf9e9ddae4ace", "torch": "2.9.1+cu128"}

@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 858" width="1040" height="858" role="img">
+<title>Grouping the same four examples for one optimizer update</title>
+<desc>Peaks in MiB, pooled throughput, six individual trials and a separate 6 GiB test. The linked tables give exact rates and times. Hollow dots flag possible external load.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="0" y="0" width="1040" height="858" fill="#ffffff" rx="0"/>
+<text x="26" y="34" font-size="25" fill="#132e43" font-weight="700" text-anchor="start">Four 1024-token examples per optimizer update</text>
+<text x="27" y="61" font-size="15" fill="#355368" font-weight="400" text-anchor="start">Qwen3-0.6B   /   BF16 LoRA   /   RTX 5070 Ti Laptop   /   #701 at 5b1d129   /   #707 at 503e0af</text>
+<rect x="24" y="82" width="992" height="1" fill="#d9e4e9" rx="0"/>
+<text x="27" y="110" font-size="15" fill="#132e43" font-weight="700" text-anchor="start">Training path</text>
+<text x="210" y="110" font-size="15" fill="#132e43" font-weight="700" text-anchor="start">Allocated / reserved</text>
+<text x="595" y="110" font-size="15" fill="#132e43" font-weight="700" text-anchor="start">Input tokens per second</text>
+<text x="957" y="110" font-size="15" fill="#132e43" font-weight="700" text-anchor="middle">6 GiB cap</text>
+<text x="210" y="134" font-size="13" fill="#355368" font-weight="400" text-anchor="start">0 to 8,192 MiB   ·   peak</text>
+<text x="595" y="134" font-size="13" fill="#355368" font-weight="400" text-anchor="start">0 to 1,500   ·   six trials × ten updates</text>
+<text x="957" y="134" font-size="13" fill="#355368" font-weight="400" text-anchor="middle">updates</text>
+<rect x="23" y="151" width="994" height="29" fill="#eff4f7" rx="3"/>
+<text x="33" y="171" font-size="14" fill="#132e43" font-weight="700" text-anchor="start">1 row per pack, 4 forward/backward passes</text>
+<text x="35" y="202" font-size="15" fill="#71889a" font-weight="700" text-anchor="start">original</text>
+<rect x="210" y="192" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="192" width="111.49" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="192" width="103.58" height="10" fill="#71889a" rx="0"/>
+<text x="562" y="202" font-size="14" fill="#355368" font-weight="400" text-anchor="end">3,822 / 4,114</text>
+<rect x="595" y="196" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="643.92" cy="201" r="2.8"><title>Round 2, 361.46 tokens/s, flagged</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="646.77" cy="193" r="2.8"><title>Round 1, 382.50 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="636.35" cy="193" r="2.8"><title>Round 3, 305.53 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="775.00" cy="201" r="2.8"><title>Round 4, 1330.06 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="778.63" cy="193" r="2.8"><title>Round 5, 1356.89 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="771.74" cy="193" r="2.8"><title>Round 6, 1305.98 tokens/s</title></circle>
+<circle cx="669.44" cy="197" r="5.4" fill="#71889a" stroke="white" stroke-width="1.4"/>
+<text x="867" y="202" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">550.0</text>
+<text x="957" y="202" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<text x="35" y="231" font-size="15" fill="#007567" font-weight="700" text-anchor="start">#737</text>
+<rect x="210" y="221" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="221" width="111.49" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="221" width="103.58" height="10" fill="#007567" rx="0"/>
+<text x="562" y="231" font-size="14" fill="#355368" font-weight="400" text-anchor="end">3,822 / 4,114</text>
+<rect x="595" y="225" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="660.06" cy="222" r="2.8"><title>Round 1, 480.71 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="636.53" cy="230" r="2.8"><title>Round 2, 306.84 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="726.44" cy="222" r="2.8"><title>Round 3, 971.21 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="645.93" cy="230" r="2.8"><title>Round 4, 376.35 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="778.98" cy="222" r="2.8"><title>Round 5, 1359.43 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="782.72" cy="230" r="2.8"><title>Round 6, 1387.07 tokens/s</title></circle>
+<circle cx="672.46" cy="226" r="5.4" fill="#007567" stroke="white" stroke-width="1.4"/>
+<text x="867" y="231" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">572.4</text>
+<text x="957" y="231" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<text x="35" y="260" font-size="15" fill="#3655b9" font-weight="700" text-anchor="start">#701 off</text>
+<rect x="210" y="250" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="250" width="103.25" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="250" width="95.49" height="10" fill="#3655b9" rx="0"/>
+<text x="562" y="260" font-size="14" fill="#355368" font-weight="400" text-anchor="end">3,524 / 3,810</text>
+<rect x="595" y="254" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="646.57" cy="251" r="2.8"><title>Round 1, 381.09 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="660.81" cy="259" r="2.8"><title>Round 2, 486.25 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="724.12" cy="251" r="2.8"><title>Round 3, 954.07 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="758.83" cy="259" r="2.8"><title>Round 4, 1210.58 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="710.56" cy="251" r="2.8"><title>Round 5, 853.88 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="767.67" cy="259" r="2.8"><title>Round 6, 1275.88 tokens/s</title></circle>
+<circle cx="690.42" cy="255" r="5.4" fill="#3655b9" stroke="white" stroke-width="1.4"/>
+<text x="867" y="260" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">705.1</text>
+<text x="957" y="260" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<text x="35" y="289" font-size="15" fill="#3655b9" font-weight="700" text-anchor="start">#701 on</text>
+<rect x="210" y="279" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="279" width="72.68" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="279" width="71.18" height="10" fill="#3655b9" rx="0"/>
+<text x="562" y="289" font-size="14" fill="#355368" font-weight="400" text-anchor="end">2,627 / 2,682</text>
+<rect x="595" y="283" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="687.14" cy="288" r="2.8"><title>Round 2, 680.82 tokens/s, flagged</title></circle>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="605.82" cy="280" r="2.8"><title>Round 3, 79.92 tokens/s, flagged</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="759.76" cy="280" r="2.8"><title>Round 1, 1217.47 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="652.29" cy="288" r="2.8"><title>Round 4, 423.33 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="743.90" cy="280" r="2.8"><title>Round 5, 1100.23 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="785.84" cy="288" r="2.8"><title>Round 6, 1410.11 tokens/s</title></circle>
+<circle cx="638.23" cy="284" r="5.4" fill="#3655b9" stroke="white" stroke-width="1.4"/>
+<text x="867" y="289" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">319.4</text>
+<text x="957" y="289" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<text x="35" y="318" font-size="15" fill="#ad4e22" font-weight="700" text-anchor="start">#707 off</text>
+<rect x="210" y="308" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="308" width="111.49" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="308" width="103.58" height="10" fill="#ad4e22" rx="0"/>
+<text x="562" y="318" font-size="14" fill="#355368" font-weight="400" text-anchor="end">3,822 / 4,114</text>
+<rect x="595" y="312" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="649.82" cy="309" r="2.8"><title>Round 1, 405.05 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="752.21" cy="317" r="2.8"><title>Round 2, 1161.62 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="628.22" cy="309" r="2.8"><title>Round 3, 245.46 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="631.51" cy="317" r="2.8"><title>Round 4, 269.78 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="781.90" cy="309" r="2.8"><title>Round 5, 1381.07 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="780.43" cy="317" r="2.8"><title>Round 6, 1370.16 tokens/s</title></circle>
+<circle cx="659.63" cy="313" r="5.4" fill="#ad4e22" stroke="white" stroke-width="1.4"/>
+<text x="867" y="318" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">477.5</text>
+<text x="957" y="318" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<text x="35" y="347" font-size="15" fill="#ad4e22" font-weight="700" text-anchor="start">#707 on</text>
+<rect x="210" y="337" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="337" width="81.03" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="337" width="79.25" height="10" fill="#ad4e22" rx="0"/>
+<text x="562" y="347" font-size="14" fill="#355368" font-weight="400" text-anchor="end">2,924 / 2,990</text>
+<rect x="595" y="341" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="623.25" cy="346" r="2.8"><title>Round 2, 208.74 tokens/s, flagged</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="644.45" cy="333" r="2.8"><title>Round 1, 365.39 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="678.98" cy="338" r="2.8"><title>Round 3, 620.54 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="632.72" cy="346" r="2.8"><title>Round 4, 278.74 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="664.00" cy="338" r="2.8"><title>Round 5, 509.86 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="783.20" cy="346" r="2.8"><title>Round 6, 1390.62 tokens/s</title></circle>
+<circle cx="647.70" cy="342" r="5.4" fill="#ad4e22" stroke="white" stroke-width="1.4"/>
+<text x="867" y="347" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">389.4</text>
+<text x="957" y="347" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<rect x="23" y="367" width="994" height="29" fill="#eff4f7" rx="3"/>
+<text x="33" y="387" font-size="14" fill="#132e43" font-weight="700" text-anchor="start">2 rows per pack, 2 forward/backward passes</text>
+<text x="35" y="418" font-size="15" fill="#71889a" font-weight="700" text-anchor="start">original</text>
+<rect x="210" y="408" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="408" width="145.15" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="408" width="137.41" height="10" fill="#71889a" rx="0"/>
+<text x="562" y="418" font-size="14" fill="#355368" font-weight="400" text-anchor="end">5,071 / 5,356</text>
+<rect x="595" y="412" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="662.47" cy="404" r="2.8"><title>Round 1, 498.58 tokens/s, flagged</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="684.03" cy="417" r="2.8"><title>Round 2, 657.88 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="639.88" cy="409" r="2.8"><title>Round 3, 331.66 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="677.72" cy="409" r="2.8"><title>Round 4, 611.21 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="712.44" cy="409" r="2.8"><title>Round 5, 867.79 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="663.06" cy="422" r="2.8"><title>Round 6, 502.94 tokens/s</title></circle>
+<circle cx="666.75" cy="413" r="5.4" fill="#71889a" stroke="white" stroke-width="1.4"/>
+<text x="867" y="418" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">530.1</text>
+<text x="957" y="418" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<text x="35" y="447" font-size="15" fill="#007567" font-weight="700" text-anchor="start">#737</text>
+<rect x="210" y="437" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="437" width="145.15" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="437" width="137.41" height="10" fill="#007567" rx="0"/>
+<text x="562" y="447" font-size="14" fill="#355368" font-weight="400" text-anchor="end">5,071 / 5,356</text>
+<rect x="595" y="441" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="654.67" cy="438" r="2.8"><title>Round 1, 440.92 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="638.06" cy="446" r="2.8"><title>Round 2, 318.19 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="749.97" cy="438" r="2.8"><title>Round 3, 1145.10 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="766.25" cy="446" r="2.8"><title>Round 4, 1265.41 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="652.70" cy="446" r="2.8"><title>Round 5, 426.34 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="666.40" cy="452" r="2.8"><title>Round 6, 527.56 tokens/s</title></circle>
+<circle cx="666.76" cy="442" r="5.4" fill="#007567" stroke="white" stroke-width="1.4"/>
+<text x="867" y="447" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">530.3</text>
+<text x="957" y="447" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<text x="35" y="476" font-size="15" fill="#3655b9" font-weight="700" text-anchor="start">#701 off</text>
+<rect x="210" y="466" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="466" width="137.45" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="466" width="129.33" height="10" fill="#3655b9" rx="0"/>
+<text x="562" y="476" font-size="14" fill="#355368" font-weight="400" text-anchor="end">4,772 / 5,072</text>
+<rect x="595" y="470" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="713.04" cy="467" r="2.8"><title>Round 1, 872.22 tokens/s, flagged</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="743.29" cy="475" r="2.8"><title>Round 2, 1095.77 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="677.12" cy="461" r="2.8"><title>Round 3, 606.83 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="682.10" cy="480" r="2.8"><title>Round 4, 643.58 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="645.85" cy="467" r="2.8"><title>Round 5, 375.77 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="664.66" cy="475" r="2.8"><title>Round 6, 514.75 tokens/s</title></circle>
+<circle cx="677.31" cy="471" r="5.4" fill="#3655b9" stroke="white" stroke-width="1.4"/>
+<text x="867" y="476" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">608.2</text>
+<text x="957" y="476" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<text x="35" y="505" font-size="15" fill="#3655b9" font-weight="700" text-anchor="start">#701 on</text>
+<rect x="210" y="495" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="495" width="78.7" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="495" width="76.04" height="10" fill="#3655b9" rx="0"/>
+<text x="562" y="505" font-size="14" fill="#355368" font-weight="400" text-anchor="end">2,806 / 2,904</text>
+<rect x="595" y="499" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="689.02" cy="496" r="2.8"><title>Round 3, 694.74 tokens/s, flagged</title></circle>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="665.44" cy="509" r="2.8"><title>Round 6, 520.53 tokens/s, flagged</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="695.86" cy="496" r="2.8"><title>Round 1, 745.26 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="674.80" cy="504" r="2.8"><title>Round 2, 589.67 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="639.50" cy="504" r="2.8"><title>Round 4, 328.84 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="642.37" cy="496" r="2.8"><title>Round 5, 350.04 tokens/s</title></circle>
+<circle cx="661.04" cy="500" r="5.4" fill="#3655b9" stroke="white" stroke-width="1.4"/>
+<text x="867" y="505" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">488.0</text>
+<text x="957" y="505" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<text x="35" y="534" font-size="15" fill="#ad4e22" font-weight="700" text-anchor="start">#707 off</text>
+<rect x="210" y="524" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="524" width="145.15" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="524" width="137.41" height="10" fill="#ad4e22" rx="0"/>
+<text x="562" y="534" font-size="14" fill="#355368" font-weight="400" text-anchor="end">5,071 / 5,356</text>
+<rect x="595" y="528" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="653.09" cy="520" r="2.8"><title>Round 1, 429.24 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="636.76" cy="533" r="2.8"><title>Round 2, 308.54 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="647.31" cy="525" r="2.8"><title>Round 3, 386.56 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="764.14" cy="533" r="2.8"><title>Round 4, 1249.83 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="644.97" cy="533" r="2.8"><title>Round 5, 369.26 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="731.67" cy="533" r="2.8"><title>Round 6, 1009.91 tokens/s</title></circle>
+<circle cx="659.16" cy="529" r="5.4" fill="#ad4e22" stroke="white" stroke-width="1.4"/>
+<text x="867" y="534" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">474.1</text>
+<text x="957" y="534" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<text x="35" y="563" font-size="15" fill="#ad4e22" font-weight="700" text-anchor="start">#707 on</text>
+<rect x="210" y="553" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="553" width="87.04" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="553" width="84.09" height="10" fill="#ad4e22" rx="0"/>
+<text x="562" y="563" font-size="14" fill="#355368" font-weight="400" text-anchor="end">3,103 / 3,212</text>
+<rect x="595" y="557" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="693.58" cy="554" r="2.8"><title>Round 1, 728.40 tokens/s, flagged</title></circle>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="700.36" cy="562" r="2.8"><title>Round 2, 778.55 tokens/s, flagged</title></circle>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="639.21" cy="554" r="2.8"><title>Round 3, 326.70 tokens/s, flagged</title></circle>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="619.99" cy="562" r="2.8"><title>Round 6, 184.69 tokens/s, flagged</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="671.82" cy="562" r="2.8"><title>Round 4, 567.66 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="658.44" cy="554" r="2.8"><title>Round 5, 468.75 tokens/s</title></circle>
+<circle cx="649.03" cy="558" r="5.4" fill="#ad4e22" stroke="white" stroke-width="1.4"/>
+<text x="867" y="563" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">399.3</text>
+<text x="957" y="563" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<rect x="23" y="583" width="994" height="29" fill="#eff4f7" rx="3"/>
+<text x="33" y="603" font-size="14" fill="#132e43" font-weight="700" text-anchor="start">4 rows per pack, 1 forward/backward pass</text>
+<text x="35" y="634" font-size="15" fill="#71889a" font-weight="700" text-anchor="start">original</text>
+<rect x="210" y="624" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="624" width="212.79" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="624" width="204.49" height="10" fill="#71889a" rx="0"/>
+<text x="562" y="634" font-size="14" fill="#355368" font-weight="400" text-anchor="end">7,546 / 7,852</text>
+<rect x="595" y="628" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="676.38" cy="620" r="2.8"><title>Round 1, 601.31 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="667.76" cy="633" r="2.8"><title>Round 2, 537.64 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="765.15" cy="625" r="2.8"><title>Round 3, 1257.24 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="648.96" cy="633" r="2.8"><title>Round 4, 398.74 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="678.73" cy="638" r="2.8"><title>Round 5, 618.69 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="769.21" cy="633" r="2.8"><title>Round 6, 1287.26 tokens/s</title></circle>
+<circle cx="683.07" cy="629" r="5.4" fill="#71889a" stroke="white" stroke-width="1.4"/>
+<text x="867" y="634" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">650.8</text>
+<text x="957" y="634" font-size="14" fill="#9f3a1b" font-weight="400" text-anchor="middle">OOM at 1</text>
+<text x="35" y="663" font-size="15" fill="#007567" font-weight="700" text-anchor="start">#737</text>
+<rect x="210" y="653" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="653" width="212.79" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="653" width="204.49" height="10" fill="#007567" rx="0"/>
+<text x="562" y="663" font-size="14" fill="#355368" font-weight="400" text-anchor="end">7,546 / 7,852</text>
+<rect x="595" y="657" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="665.55" cy="654" r="2.8"><title>Round 1, 521.33 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="673.47" cy="662" r="2.8"><title>Round 2, 579.86 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="657.13" cy="654" r="2.8"><title>Round 3, 459.05 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="771.37" cy="662" r="2.8"><title>Round 4, 1303.24 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="669.11" cy="667" r="2.8"><title>Round 5, 547.64 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="770.75" cy="654" r="2.8"><title>Round 6, 1298.63 tokens/s</title></circle>
+<circle cx="683.41" cy="658" r="5.4" fill="#007567" stroke="white" stroke-width="1.4"/>
+<text x="867" y="663" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">653.3</text>
+<text x="957" y="663" font-size="14" fill="#9f3a1b" font-weight="400" text-anchor="middle">OOM at 1</text>
+<text x="35" y="692" font-size="15" fill="#3655b9" font-weight="700" text-anchor="start">#701 off</text>
+<rect x="210" y="682" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="682" width="203.19" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="682" width="196.45" height="10" fill="#3655b9" rx="0"/>
+<text x="562" y="692" font-size="14" fill="#355368" font-weight="400" text-anchor="end">7,249 / 7,498</text>
+<rect x="595" y="686" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="683.84" cy="678" r="2.8"><title>Round 1, 656.47 tokens/s, flagged</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="652.75" cy="691" r="2.8"><title>Round 2, 426.74 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="674.95" cy="678" r="2.8"><title>Round 3, 590.74 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="773.37" cy="691" r="2.8"><title>Round 4, 1318.00 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="650.64" cy="683" r="2.8"><title>Round 5, 411.17 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="778.49" cy="683" r="2.8"><title>Round 6, 1355.82 tokens/s</title></circle>
+<circle cx="680.58" cy="687" r="5.4" fill="#3655b9" stroke="white" stroke-width="1.4"/>
+<text x="867" y="692" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">632.4</text>
+<text x="957" y="692" font-size="14" fill="#9f3a1b" font-weight="400" text-anchor="middle">OOM at 1</text>
+<text x="35" y="721" font-size="15" fill="#3655b9" font-weight="700" text-anchor="start">#701 on</text>
+<rect x="210" y="711" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="711" width="89.75" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="711" width="86.95" height="10" fill="#3655b9" rx="0"/>
+<text x="562" y="721" font-size="14" fill="#355368" font-weight="400" text-anchor="end">3,209 / 3,312</text>
+<rect x="595" y="715" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="717.08" cy="707" r="2.8"><title>Round 3, 902.10 tokens/s, flagged</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="665.04" cy="712" r="2.8"><title>Round 1, 517.57 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="731.77" cy="720" r="2.8"><title>Round 2, 1010.63 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="771.90" cy="720" r="2.8"><title>Round 4, 1307.16 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="770.99" cy="712" r="2.8"><title>Round 5, 1300.39 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="765.91" cy="725" r="2.8"><title>Round 6, 1262.90 tokens/s</title></circle>
+<circle cx="722.75" cy="716" r="5.4" fill="#3655b9" stroke="white" stroke-width="1.4"/>
+<text x="867" y="721" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">944.0</text>
+<text x="957" y="721" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<text x="35" y="750" font-size="15" fill="#ad4e22" font-weight="700" text-anchor="start">#707 off</text>
+<rect x="210" y="740" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="740" width="212.79" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="740" width="204.49" height="10" fill="#ad4e22" rx="0"/>
+<text x="562" y="750" font-size="14" fill="#355368" font-weight="400" text-anchor="end">7,546 / 7,852</text>
+<rect x="595" y="744" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="673.79" cy="741" r="2.8"><title>Round 1, 582.20 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="772.86" cy="749" r="2.8"><title>Round 2, 1314.26 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="647.79" cy="741" r="2.8"><title>Round 3, 390.06 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="774.00" cy="741" r="2.8"><title>Round 4, 1322.67 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="656.56" cy="741" r="2.8"><title>Round 5, 454.88 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="769.01" cy="736" r="2.8"><title>Round 6, 1285.76 tokens/s</title></circle>
+<circle cx="687.54" cy="745" r="5.4" fill="#ad4e22" stroke="white" stroke-width="1.4"/>
+<text x="867" y="750" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">683.8</text>
+<text x="957" y="750" font-size="14" fill="#9f3a1b" font-weight="400" text-anchor="middle">OOM at 1</text>
+<text x="35" y="779" font-size="15" fill="#ad4e22" font-weight="700" text-anchor="start">#707 on</text>
+<rect x="210" y="769" width="222" height="10" fill="#edf2f5" rx="0"/>
+<rect x="210" y="769" width="98.1" height="10" fill="#b5c6d2" rx="0"/>
+<rect x="210" y="769" width="94.99" height="10" fill="#ad4e22" rx="0"/>
+<text x="562" y="779" font-size="14" fill="#355368" font-weight="400" text-anchor="end">3,505 / 3,620</text>
+<rect x="595" y="773" width="203" height="2" fill="#e2ebef" rx="0"/>
+<circle fill="white" stroke="#a2441a" stroke-width="1.2" cx="653.27" cy="770" r="2.8"><title>Round 1, 430.60 tokens/s, flagged</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="758.13" cy="778" r="2.8"><title>Round 2, 1205.43 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="753.24" cy="770" r="2.8"><title>Round 3, 1169.25 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="693.48" cy="778" r="2.8"><title>Round 4, 727.65 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="699.96" cy="765" r="2.8"><title>Round 5, 775.57 tokens/s</title></circle>
+<circle fill="#7b91a3" stroke="#7b91a3" stroke-width="1.2" cx="781.82" cy="778" r="2.8"><title>Round 6, 1380.47 tokens/s</title></circle>
+<circle cx="704.80" cy="774" r="5.4" fill="#ad4e22" stroke="white" stroke-width="1.4"/>
+<text x="867" y="779" font-size="14" fill="#132e43" font-weight="700" text-anchor="end">811.3</text>
+<text x="957" y="779" font-size="14" fill="#006650" font-weight="400" text-anchor="middle">12/12</text>
+<rect x="24" y="801" width="992" height="1" fill="#d9e4e9" rx="0"/>
+<text x="27" y="823" font-size="13" fill="#355368" font-weight="400" text-anchor="start">Color marks peak allocation and pooled speed. Pale bars show reserved peaks. Hollow dots flag possible external load.</text>
+<text x="27" y="845" font-size="13" fill="#355368" font-weight="400" text-anchor="start">The 6 GiB limit applies only to the training worker in a separate PyTorch allocator test on the 12 GB device.</text>
+</g></svg>

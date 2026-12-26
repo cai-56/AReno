@@ -1,0 +1,3 @@
+## Additional sensitivity check
+
+Added after the one-row probes and before the Trainer measurements. The single-row controls showed examples where a candidate missed the PyTorch threshold but had smaller error against the closed form. Re-run each untimed Trainer oracle once with FP64 log-softmax, casting the selected logps to FP32 for the original loss. The materialized BF16 projection, returned logits gradient dtype, packed inputs, loss and downstream network stay unchanged. Compare all candidates to both references. The primary reference remains FP32 log-softmax. The second reference diagnoses sensitivity to the reduction and gradient cancellation. It is neither an FP64 model nor an alternative acceptance criterion.

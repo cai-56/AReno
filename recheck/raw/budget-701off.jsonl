@@ -1,0 +1,2 @@
+{"path": "701off", "route": "packed_next_token_logprobs", "seed": 588, "context": 4096, "data_sha256": "d445c395cd3afc41b13dd06c1b2c4573ac0ea670559e00aaa4dbf9e9ddae4ace", "total": 12792365056, "fraction": 0.5036168773950286, "budget": 6442450944, "starting_reserved": 0}
+{"step": 1, "inputs": "1b5508357e890ba47fc6996a8e38680b0a916b10eb653bf366a63e9193600ed7", "oom": true, "calls": 1, "num_ooms": 1, "allocated": 5230222848, "reserved": 5450498048, "free": 6138363904}

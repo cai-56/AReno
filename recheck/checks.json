@@ -1,0 +1,31 @@
+{
+  "cpu-suite": {
+    "deselected": 2200,
+    "passed": 1486,
+    "skipped": 94,
+    "subtests passed": 16,
+    "warnings": 39
+  },
+  "documentation": {
+    "existing_warning": "getting-started/mlx.rst:106: WARNING: Title underline too short.",
+    "full_strict": false,
+    "strict_page": true
+  },
+  "environment": {
+    "areno_accel": true,
+    "areno_ready": true,
+    "flash_attn": false
+  },
+  "focused-cuda": {
+    "passed": 18,
+    "subtests passed": 4
+  },
+  "joint-tests-701": {
+    "passed": 70,
+    "subtests passed": 4
+  },
+  "joint-tests-707": {
+    "passed": 45,
+    "subtests passed": 4
+  }
+}

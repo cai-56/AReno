@@ -1,0 +1,24 @@
+{
+  "cpu-regression": {
+    "deselected": 2200,
+    "passed": 1484,
+    "skipped": 94,
+    "subtests passed": 14,
+    "warnings": 39
+  },
+  "environment": {
+    "areno_accel": true,
+    "areno_ready": true,
+    "flash_attn": false
+  },
+  "tests-fixed": {
+    "passed": 16,
+    "subtests passed": 2
+  },
+  "tests-pr701": {
+    "passed": 52
+  },
+  "tests-pr707": {
+    "passed": 27
+  }
+}

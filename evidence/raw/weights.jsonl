@@ -1,0 +1,2 @@
+{"name": "model.embed_tokens.weight", "dtype": "BF16", "shape": [151936, 1024], "data_offsets": [311164928, 622329856], "sha256": "8f29acf519434862d95613b2b4f6b9d14933a5e4d16baebf8ac0b33b410acfb6"}
+{"name": "lm_head.weight", "dtype": "BF16", "shape": [151936, 1024], "data_offsets": [0, 311164928], "sha256": "8f29acf519434862d95613b2b4f6b9d14933a5e4d16baebf8ac0b33b410acfb6"}

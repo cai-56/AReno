@@ -1,0 +1,1 @@
+{"positions": 64, "changed_denominators": 50, "max_denom_delta": 7.152557373046875e-07, "changed_logit_grads": 62, "changed_targets": 14, "wrong_targets_with_ref_denom": 0, "dz_abs": 3.8915467291654376e-08, "dz_after": 8.320008679871901e-15, "dx_abs": 3.322540644760059e-08, "dx_after": 0.0, "dx_reference": 0.03728588974923908}
